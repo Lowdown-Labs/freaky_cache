@@ -1,0 +1,14 @@
+target/
+artifacts/
+vendor/
+.git/
+.gitignore
+
+.superpowers/
+research/
+docs/
+
+*.swp
+.DS_Store
+__pycache__/
+*.pyc

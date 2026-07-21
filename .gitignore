@@ -1,0 +1,8 @@
+/target
+*.swp
+.DS_Store
+artifacts/
+__pycache__/
+*.pyc
+vendor/
+.cargo/

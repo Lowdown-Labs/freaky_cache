@@ -1,0 +1,4 @@
+FREAKY cache
+Portions of the cache algorithms in this project are reimplementations of
+techniques from Valkey and Redis (<= 7.2.4), both BSD-3-Clause licensed.
+No source code was copied; algorithms were reimplemented in safe Rust.

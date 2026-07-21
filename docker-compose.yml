@@ -1,0 +1,28 @@
+services:
+  node1:
+    build: .
+    environment:
+      FREAKY_BUDGET_MB: 256
+
+  node2:
+    build: .
+    environment:
+      FREAKY_BUDGET_MB: 256
+
+  node3:
+    build: .
+    environment:
+      FREAKY_BUDGET_MB: 256
+
+  router:
+    build: .
+    entrypoint: ["/freaky-router"]
+    environment:
+      FREAKY_ROUTER_BIND: 0.0.0.0:6380
+      FREAKY_NODES: node1:6969,node2:6969,node3:6969
+    ports:
+      - "6380:6380"
+    depends_on:
+      - node1
+      - node2
+      - node3
